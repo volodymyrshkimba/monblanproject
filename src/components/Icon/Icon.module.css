@@ -1,0 +1,13 @@
+.icon {
+  fill: var(--icon);
+}
+
+.icon.active {
+  fill: var(--accent-blue);
+}
+
+.calendar {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+}

@@ -1,0 +1,115 @@
+.header {
+  position: fixed;
+  left: 0;
+  right: 0;
+  box-shadow: 0 4px 24px 0 rgba(var(--dark-primary-rgb), 0.12),
+    inset 0 12px 24px 0 rgba(var(--dark-primary-rgb), 0.12);
+  background: rgba(var(--light-secondary), 0.67);
+}
+
+.container {
+  max-width: 836px;
+  margin: 0 auto;
+  padding-top: 6px;
+  padding-bottom: 28px;
+  padding-left: 55px;
+  display: flex;
+  gap: 86px;
+}
+
+.infoWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 22px;
+}
+
+.titleWrapper {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.title {
+  font-family: var(--second-family);
+  font-size: 24px;
+  letter-spacing: -0.01em;
+}
+
+.btn {
+  border: 1px solid var(--accent-blue);
+  border-radius: 2px;
+  padding: 6px 12px;
+  font-weight: 400;
+  font-size: 13px;
+  letter-spacing: -0.03em;
+  color: var(--accent-blue);
+}
+
+.statList {
+  display: flex;
+  gap: 21px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.statName {
+  font-weight: 400;
+}
+
+.date {
+  display: inline-block;
+  font-weight: 400;
+  margin-right: 11px;
+}
+
+.datepickerWrapper {
+  display: inline-block;
+  width: 162px;
+  position: relative;
+}
+
+.datepickerWrapper:first-of-type {
+  margin-right: 24px;
+}
+
+@media screen and (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    gap: 10px;
+    max-width: 436px;
+  }
+
+  .datepickerWrapper:first-of-type {
+    margin-right: 2px;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .container {
+    gap: 5px;
+    max-width: 336px;
+    padding-top: 6px;
+    padding-bottom: 18px;
+    padding-left: 25px;
+  }
+
+  .titleWrapper {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .statList {
+    flex-direction: column;
+  }
+
+  .datepickerWrapper:first-of-type {
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  .date {
+    margin-right: 0px;
+    margin-bottom: 5px;
+  }
+}

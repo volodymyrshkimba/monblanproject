@@ -1,0 +1,152 @@
+@import "node_modules/modern-normalize/modern-normalize.css";
+@import "react-datepicker/dist/react-datepicker.css";
+
+.react-datepicker__input-container {
+  border: 1px solid #dedede;
+  border-radius: 4px;
+  width: 162px;
+  height: 28px;
+}
+
+.react-datepicker__input-container svg {
+  border: 1px solid #dedede;
+  position: absolute;
+  top: -1px;
+  right: -1px;
+  width: 28px;
+  height: 28px;
+  background-color: #ebebeb;
+  color: #5f5f5f;
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.react-datepicker__calendar-icon {
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.react-datepicker__input-container input {
+  padding-left: 8px;
+  padding-top: 4px;
+}
+
+.react-datepicker__close-icon {
+  padding: 0;
+}
+
+.react-datepicker__close-icon::after {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: -1px;
+  left: -54px;
+  background-color: #ebebeb;
+  width: 28px;
+  height: 28px;
+  color: #5f5f5f;
+  font-size: 26px;
+  border-radius: 0px;
+  border: 1px solid #dedede;
+}
+
+.react-datepicker-ignore-onclickoutside {
+  display: none;
+  outline: none;
+}
+.react-datepicker-ignore-onclickoutside {
+  display: block;
+}
+
+input:focus-visible {
+  outline: none;
+}
+
+.react-datepicker__tab-loop {
+  display: inline-block;
+}
+
+:root {
+  /* Colors */
+  --light-primary: #fafafa;
+  --light-secondary: #ffffff;
+  --light-secondary: 255, 255, 255;
+
+  --dark-primary: #000000;
+  --dark-primary-rgb: 0, 0, 0;
+
+  --accent-blue: #3d8eda;
+  --accent-grey: #929292;
+
+  --icon: #c8c7c7;
+
+  /* Fonts */
+  --font-family: "Roboto", sans-serif;
+  --second-family: "Montserrat", sans-serif;
+
+  font-family: var(--font-family);
+  font-weight: 500;
+  color-scheme: light dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--light-primary);
+  color: var(--dark-primary);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+input,
+textarea {
+  padding: 0;
+  background-color: inherit;
+  border: none;
+  color: inherit;
+  font: inherit;
+}
+
+button {
+  padding: 0;
+  color: inherit;
+  cursor: pointer;
+  border: none;
+  background-color: transparent;
+  letter-spacing: inherit;
+}
+
+svg {
+  display: block;
+  fill: none;
+  stroke: none;
+}

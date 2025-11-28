@@ -1,0 +1,5 @@
+.pageWrapper {
+  height: 100vh;
+  background: url(./img/bg1.png) no-repeat,
+    url(./img/bg2.png) no-repeat right bottom 42px;
+}
